@@ -38,7 +38,7 @@ CsLua is a program that can be executed on a project containing normal library C
 A quick way to get started is to use the [MyAddOn template](https://raw.githubusercontent.com/Pilus/CsLuaConverter/cd60abbc9aa77f4e8f5e2cf530bd3aa0110a64fa/Packs/MyAddOn.zip). This is an empty AddOn solution that contains 3 projects:
 * MyAddOn: The addon code it self
 * BlizzardApi: Interfaces for the ingame UI, in order to reference them in the code. Note that the project does not include all api methods yet, but it can be expanded and changed as needed, allowing the AddOn author to be up to date with the UI changes of the target WoW version.
-* MyAddOn.CsLuaTrigger: Handles running the CsLua converter when the build is done. This is done with the post build event "cmd /c ""$(SolutionDir)CsLuaConverter\CsLuaConverter.exe" "$(SolutionPath)" "$(SolutionDir)..\..\AddOns"" ". Note that it is important that it references all other projects in the solution, as it ohterwise will not be executed as the last.
+* MyAddOn.CsLuaTrigger: Handles running the CsLua converter when the build is done. This is done with the post build event `cmd /c ""$(SolutionDir)CsLuaConverter\CsLuaConverter.exe" "$(SolutionPath)" "$(SolutionDir)..\..\AddOns""`. Note that it is important that it references all other projects in the solution, as it ohterwise will not be executed as the last.
 
 The target AddOn folder is by default set to two levels over the solution dir. This can be adjusted by adjusting the post build event in the CsLuaTrigger.
 
