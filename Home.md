@@ -46,10 +46,7 @@ The target AddOn folder is by default set to two levels over the solution dir. T
 
 An example of more advanced usage is the [Grind-O-Meter AddOn](https://github.com/Pilus/CsLuaConverter/raw/master/Packs/GrindOMeter.zip). This also includes unit test, integration test and a game simulator that can be used for simulating the WoW behavior in integration tests. The game simulator can also read the ui frame xml and construct the ui in memory, so the integration test can interact with it.
 
-> Current status of GrindOMeter: Currently the GrindOMeter example does get compiled to Lua code successfully, but it does not work in-game atm due to multiple bugs that are currently being fixed. These includes:
-> * Partial interfaces not working
-> * Wrapper is not working. This also means that it is not possible to call Blizzard APIs
-> * Classes including references to its own type inside methods in it.
+> Current status of GrindOMeter: Currently the GrindOMeter example does get compiled to Lua code successfully, but it does not work in-game atm due to multiple bugs that are currently being fixed. 
 
 ## Requirements
 CsLua requires MSBuild v.12 or higher. This is included in Visual Studio 2013 or newer. If you are using an earlier 
